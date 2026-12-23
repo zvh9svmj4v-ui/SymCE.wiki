@@ -11,10 +11,12 @@ SOLVE(X²=2,X)  -> X=-√(2) or X=√(2)
 
 **Install in one line:** download `SYMCE.8xp` and the `SYMCE#.8xv` files from the latest release, send them to the Archive, then run `prgmSYMCE` through AsmHook.
 
+**Latest version:** [SymCE 2.0](https://github.com/zvh9svmj4v-ui/SymCE/releases/latest). It fixes wrong answers that older versions could give, so please update. New in 2.0: built-in formulas, `NSOLVE(`, more equations and integrals, a Number menu, and SymCE menus in the program editor.
+
 ## Pages
 
 - [[Install]]: steps, settings and upgrades
-- [[Commands]]: the ALPHA+DOWN menu and the main commands
+- [[Commands]]: the menus, the built-in formulas and the main commands
 - [[TI-BASIC-Programs]]: using SymCE commands in your own programs
 - [[Grapher]]: SymCE's full-screen graph (all 320×240 pixels)
 - [[Troubleshooting]]: install and error messages

@@ -8,7 +8,7 @@ Disp Str1
 Disp SOLVE(X²=2,X)
 ```
 
-- In the program editor, type the command name in capitals with ALPHA, then `(`.
+- In the program editor, press 2nd MATH, then LEFT to Alg, Calc or Geo, and pick a command. SymCE types its name for you. You can also type the name in capitals with ALPHA, then `(`.
 - The answer is a string. Store it in a string such as `Str1`, or show it with `Disp`.
 - Your program is never changed. SymCE runs a hidden copy of it.
 - If the last line is a SymCE command (no `Disp`), the home screen shows that answer in place of `Done`, and UP keeps it. `Disp` lines are not kept in the history; that is how every TI-84 works.

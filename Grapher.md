@@ -13,7 +13,7 @@ In measurements in [USAGE](https://github.com/zvh9svmj4v-ui/SymCE/blob/main/docs
 ## Keys
 
 - Arrows: a free cursor (X and Y shown at the bottom)
-- **TRACE**: traces the selected function. Left and right step through points, up and down change function.
+- **TRACE**: traces the selected function. Left and right step through points, up and down change function. It stops on zeros, intercepts, intersections, minima and maxima; APPS, then SymCE, then 6 turns that off.
 - **ZOOM**: the usual zoom menu. Every item works on SymCE's big graph.
 - **2nd CALC**: value, zero, minimum, maximum, intersect, dy/dx and integral
 - **2nd DRAW**: ClrDraw, Line(, Horizontal, Vertical, Circle(, Pen and points

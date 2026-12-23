@@ -1,5 +1,9 @@
 # Troubleshooting
 
+## Wrong answers
+
+Versions before 2.0 could give wrong answers, for example `SOLVE(2^X/3^X=4,X)` said `2`. Update to the [latest release](https://github.com/zvh9svmj4v-ui/SymCE/releases/latest).
+
 ## Install messages
 
 The installer checks everything before it deletes or writes. If it stops, the calculator is left as it was.
@@ -27,8 +31,8 @@ SymCE shows its own error screen for a command it cannot finish. Press `1` to go
 |---|---|
 | `NO SOLUTION` | No real solution. For complex ones, use CSOLVE(. |
 | `ALWAYS TRUE` | True for every value. |
-| `TOO WIDE` | The answer does not fit the screen. In Classic, try MathPrint. |
-| `SYMCE LIMIT` | SymCE cannot do this one exactly. |
+| `TOO WIDE` | The answer is too wide for the screen. |
+| `SYMCE LIMIT` | SymCE cannot do this one exactly. For an equation, try NSOLVE( for a decimal answer. |
 | `SYNTAX` | Check the arguments. |
 | `ARGUMENT` | An argument is in the wrong place or wrong type. |
 | `DOMAIN` | Not defined for these values. |
